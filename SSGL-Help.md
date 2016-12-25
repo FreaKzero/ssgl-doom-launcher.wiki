@@ -1,0 +1,1 @@
+Official Wiki of Super Shotgun Launcher
