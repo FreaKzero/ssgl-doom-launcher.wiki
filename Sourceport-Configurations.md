@@ -1,5 +1,5 @@
-# 1. gzDoom
+# gzDoom
 some text
 
-# 2. zDoom
+# zDoom
 some text
