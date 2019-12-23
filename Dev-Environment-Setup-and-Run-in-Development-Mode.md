@@ -13,6 +13,6 @@ yarn && yarn start
 As also the Webpack dev server environment for the **electron renderer** bundle which runs on port **1666**.
 
 # FAQ
-**After i run yarn start for development i just get a white blank page**
+## After i run yarn start for development i just get a white blank page
 I got this as i started the dev environment on Windows Systems... Weirdly on MacOS i dont get this Behaviour.
 Just "CTRL+R" after 1 Minute and the Loading Screen will appear.
