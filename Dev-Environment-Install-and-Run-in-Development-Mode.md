@@ -1,0 +1,2 @@
+# Requirements
+**Node** `> v10.13.0`
