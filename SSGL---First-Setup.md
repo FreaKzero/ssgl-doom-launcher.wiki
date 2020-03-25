@@ -14,7 +14,17 @@ And here are your Settings, Packages and Sourceports stored as JSON Files.
 The Directory where **ALL** your Mods and iWADS are stored, SSGL is able to differentiate between iWads and Modfiles while crawling through the Directory structures. This directory has not to be Flat, organize your files to your liking. 
 
 SSGL "sees" the following **Mod Fileextensions:**  
-`PK3,PK7,WAD,DEH,BEX,BEH,DEH,CLD,ZIP,RAR,7z`
+- PK3
+- PK7
+- WAD
+- DEH
+- BEX
+- BEH
+- DEH
+- CLD
+- ZIP
+- RAR
+- 7z
 
 SSGL can "identify" the following **iWads**  
 - chex
