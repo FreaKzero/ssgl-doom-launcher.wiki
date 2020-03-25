@@ -37,7 +37,7 @@ SSGL is able to manage and load Sourceport Configfiles based on a "Package", so 
 Sourceport parameter for "selecting" a config when starting (defaults to GZDooms `-config`)
 
 ### File Name
-**Required when Seperate Config by Package is active**
+**Required when Seperate Config by Package is active**  
 Gets automatically filled out when you select a default Config file, this is the name of the Configfile to generate. (example: `gzdoom.ini`)
 
 ### Default Config File
@@ -47,9 +47,9 @@ You can define here a "global config file" from your Harddisk which gets copied 
 SSGL is able to manage and load your Savegames based on a "Package", so you only see the Savegames which are compatible with your Package in the Ingame load menu, or load the last Savegame automatically if you start a Package from the Package View.
 
 ### Save Directory Parameter
-**Required when Seperate Savegames by Package is active**
+**Required when Seperate Savegames by Package is active**  
 Save Directory Parameter for the Sourceport (defaults to GZDooms `-savedir`)
 
 ### Load Savegame Parameter
-**Required when Seperate Savegames by Package is active**
+**Required when Seperate Savegames by Package is active**  
 Load Game Parameter for the Sourceport (defaults to GZDooms `-loadgame`)
