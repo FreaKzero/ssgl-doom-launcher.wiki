@@ -8,7 +8,7 @@ $XDG_CONFIG_HOME/ssgl-doom-launcher or ~/.config/ssgl-doom-launcher on Linux Sys
 
 And here are your Settings, Packages and Sourceports stored as JSON Files.
 
-# Step 1 - First Setup Settings
+# Step 1 - Settings
 
 ## WAD Directory (Required)
 The Directory where **ALL** your Mods and iWADS are stored, SSGL is able to differentiate between iWads and Modfiles while crawling through the Directory structures. This directory has not to be Flat, organize your files to your liking. 
@@ -31,7 +31,8 @@ Select the Sourceport file here, a Compatibility Table as also Recipies for the 
 Gets defined automatically by name of the Sourceport, you can change that name if you for example want to manage different Versions of a specific Sourceport
 
 ## Seperate Config by Package
-SSGL is able to manage and load Sourceport Configfiles based on a "Package", so you can configure your Sourceport and Keybindings to your liking for every Package seperately.
+SSGL is able to manage and load Sourceport Configfiles based on a "Package", so you can configure your Sourceport and Keybindings to your liking for every Package seperately.  
+If this Checkbox isnt activated always the global Config of the Sourceport are loaded.
 
 ### Parameter
 Sourceport parameter for "selecting" a config when starting (defaults to GZDooms `-config`)
@@ -44,7 +45,8 @@ Gets automatically filled out when you select a default Config file, this is the
 You can define here a "global config file" from your Harddisk which gets copied over everytime you create a Package. If this field isnt defined - The Sourceport created default will be used.
 
 ## Seperate Savegames by Package
-SSGL is able to manage and load your Savegames based on a "Package", so you only see the Savegames which are compatible with your Package in the Ingame load menu, or load the last Savegame automatically if you start a Package from the Package View.
+SSGL is able to manage and load your Savegames based on a "Package", so you only see the Savegames which are compatible with your Package in the Ingame load menu, or load the last Savegame automatically if you start a Package from the Package View.  
+If this Checkbox isnt activated always the global Save Directory of the Sourceport is used.
 
 ### Save Directory Parameter
 **Required when Seperate Savegames by Package is active**  
