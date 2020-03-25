@@ -22,7 +22,7 @@ SSGL can "identify" the following **iWads**
 ## SSGL Data Directory (Required)
 If you configure a Sourceport with Config and Savefile Seperation, SSGL uses and manages this directory for Savefiles and Configfiles based on the Sourceport and the Package.
 
-# Step 2 Sourceport
+# Step 2 - Sourceport
 
 ## Sourceport Path (Required)
 Select the Sourceport file here, a Compatibility Table as also Recipies for the different Sourceports will come
