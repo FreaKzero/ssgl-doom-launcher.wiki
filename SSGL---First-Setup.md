@@ -24,5 +24,25 @@ If you configure a Sourceport with Config and Savefile Seperation, SSGL uses and
 
 # Step 2 Sourceport
 
+## Sourceport Path (Required)
+Select the Sourceport file here, a Compatibility Table as also Recipies for the different Sourceports will come
+
+## Sourceport Name (Required)
+Gets filled in automatically by name of the Sourceport, you can change that name if you for example want to manage different Versions of a specific Sourceport
+
+## Seperate Config by Package
+SSGL is able to manage and load Sourceport Configfiles based on a "Package", so you can configure your Sourceport and Keybindings to your liking for every Package seperately.
+
+### Parameter
+Sourceport parameter for "selecting" a config when starting (defaults to GZDoom -config)
+
+### Default Config File
+You can define here a "global config file" from your harddisc which gets copied over everytime you create a Package. 
+
+### File Name
+Gets automatically filled out when you select a default Config file, this is the name of the configfile to generate. (example: gzdoom.ini)
+
+
+## Seperate Savegames by Package
 
 
