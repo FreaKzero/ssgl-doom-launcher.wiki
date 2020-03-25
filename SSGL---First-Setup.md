@@ -28,21 +28,28 @@ If you configure a Sourceport with Config and Savefile Seperation, SSGL uses and
 Select the Sourceport file here, a Compatibility Table as also Recipies for the different Sourceports will come
 
 ## Sourceport Name (Required)
-Gets filled in automatically by name of the Sourceport, you can change that name if you for example want to manage different Versions of a specific Sourceport
+Gets defined automatically by name of the Sourceport, you can change that name if you for example want to manage different Versions of a specific Sourceport
 
 ## Seperate Config by Package
 SSGL is able to manage and load Sourceport Configfiles based on a "Package", so you can configure your Sourceport and Keybindings to your liking for every Package seperately.
 
 ### Parameter
-Sourceport parameter for "selecting" a config when starting (defaults to GZDoom -config)
-
-### Default Config File
-You can define here a "global config file" from your harddisc which gets copied over everytime you create a Package. 
+Sourceport parameter for "selecting" a config when starting (defaults to GZDooms `-config`)
 
 ### File Name
-Gets automatically filled out when you select a default Config file, this is the name of the configfile to generate. (example: gzdoom.ini)
+**Required when Seperate Config by Package is active**
+Gets automatically filled out when you select a default Config file, this is the name of the Configfile to generate. (example: `gzdoom.ini`)
 
+### Default Config File
+You can define here a "global config file" from your Harddisk which gets copied over everytime you create a Package. If this field isnt defined - The Sourceport created default will be used.
 
 ## Seperate Savegames by Package
+SSGL is able to manage and load your Savegames based on a "Package", so you only see the Savegames which are compatible with your Package in the Ingame load menu, or load the last Savegame automatically if you start a Package from the Package View.
 
+### Save Directory Parameter
+**Required when Seperate Savegames by Package is active**
+Save Directory Parameter for the Sourceport (defaults to GZDooms `-savedir`)
 
+### Load Savegame Parameter
+**Required when Seperate Savegames by Package is active**
+Load Game Parameter for the Sourceport (defaults to GZDooms `-loadgame`)
