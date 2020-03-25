@@ -17,7 +17,23 @@ SSGL "sees" the following **Mod Fileextensions:**
 `PK3,PK7,WAD,DEH,BEX,BEH,DEH,CLD,ZIP,RAR,7z`
 
 SSGL can "identify" the following **iWads**  
-`chex,chex2,doom,doom2,doom64,freedm,freedoom1,freedoom2,hacx,heretic,heretic1,hexdd,hexen,plutonia,strife0,strife1,tnt`
+- chex
+- chex2
+- doom
+- doom2
+- doom64
+- freedm
+- freedoom1
+- freedoom2
+- hacx
+- heretic
+- heretic1
+- hexdd
+- hexen
+- plutonia
+- strife0
+- strife1
+- tnt
 
 ## SSGL Data Directory (Required)
 If you configure a Sourceport with Config and Savefile Seperation, SSGL uses and manages this directory for Savefiles and Configfiles based on the Sourceport and the Package.
