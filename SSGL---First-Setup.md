@@ -81,3 +81,5 @@ Save Directory Parameter for the Sourceport (defaults to GZDooms `-savedir`)
 ### Load Savegame Parameter
 **Required when Seperate Savegames by Package is active**  
 Load Game Parameter for the Sourceport (defaults to GZDooms `-loadgame`)
+
+If you still have Problems with the Setup, you can also always hop into the [SSGL Discord Server](https://discord.gg/MsjZhHF), we are a friendly Bunch.
