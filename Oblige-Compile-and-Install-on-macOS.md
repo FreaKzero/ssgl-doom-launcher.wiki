@@ -25,3 +25,5 @@ oblige() {
   (cd /path/to/oblige/dir && ./Oblige $@)
 }
 ```
+
+Restart your Terminal before using it.
