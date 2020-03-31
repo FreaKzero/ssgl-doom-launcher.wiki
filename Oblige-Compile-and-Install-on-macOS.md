@@ -22,6 +22,6 @@ open `~/.bash_profile` in an editor and paste in the following:
 
 ```
 oblige() {
-  (cd /<path>/<to>/<oblige git> && ./Oblige $@)
+  (cd /path/to/oblige/dir && ./Oblige $@)
 }
 ```
