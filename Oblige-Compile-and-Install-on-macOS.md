@@ -10,9 +10,9 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 `git clone git@github.com:caligari87/Oblige.git`
 
 ## Make
-`mv Makefile Makebackup`
-`mv Makefile.macos Makefile`
-`make`
+- `mv Makefile Makebackup`
+- `mv Makefile.macos Makefile`
+- `make`
 
 Right now when you start Oblige globally from the terminal you will get "Unable to find Obliges install directory" error - because its not aware of its own working directory.
 
