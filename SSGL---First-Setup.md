@@ -86,7 +86,8 @@ Save Directory Parameter for the Sourceport (defaults to GZDooms `-savedir`)
 Load Game Parameter for the Sourceport (defaults to GZDooms `-loadgame`)
 
 ## Oblige Integration
-SSGL can build Oblige Maps via saved config.  
+[Oblige](http://oblige.sourceforge.net/) is a Random Map generator if you need help to compile it on MacOS [here](https://github.com/FreaKzero/ssgl-doom-launcher/wiki/Oblige-Compile-and-Install-on-macOS) i have written up how i did it. 
+
 To save a config in Oblige, first setup your wanted settings in Oblige - after that:  
 `Menu -> Config Manager` then `in the Config Manager hit Save`  
 And Save this Build Configurations as an `.txt` File in a seperate Directory (see **Oblige Build Configs**)
