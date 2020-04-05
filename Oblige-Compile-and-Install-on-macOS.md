@@ -6,7 +6,7 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 ## Install FLTK
 `brew install fltk`
 
-## Clone the repository
+## Get the Sourcecode
 Get the LATEST Sourcecode from here (!) https://sourceforge.net/projects/oblige/
 (This is the very Last Updated Version with a Fix for scanning the AddOn Folder for *NIX Systems)
 
