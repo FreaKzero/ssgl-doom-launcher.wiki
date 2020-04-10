@@ -51,6 +51,20 @@ SSGL can "identify" the following **iWads**
 ## SSGL Data Directory (Required)
 If you configure a Sourceport with Config and Savefile Seperation, SSGL uses and manages this directory for Savefiles and Configfiles based on the Sourceport and the Package.
 
+
+## Oblige Integration
+[Oblige](http://oblige.sourceforge.net/) is a Random Map generator if you need help to compile it on MacOS [here](https://github.com/FreaKzero/ssgl-doom-launcher/wiki/Oblige-Compile-and-Install-on-macOS) i have written up how i did it. 
+
+To save a config in Oblige, first setup your wanted settings in Oblige - after that:  
+`Menu -> Config Manager` then `in the Config Manager hit Save`  
+And Save this Build Configurations as an `.txt` File in a seperate Directory (see **Oblige Build Configs**)
+
+### Oblige Binary
+The Path to the Oblige Binary or Oblige.exe
+
+### Oblige Build Configs
+The Path to the Directory where your Oblige Build Configurations are.
+
 # Step 2 - Sourceport
 
 ## Sourceport Path (Required)
@@ -84,16 +98,3 @@ Save Directory Parameter for the Sourceport (defaults to GZDooms `-savedir`)
 ### Load Savegame Parameter
 **Required when Seperate Savegames by Package is active**  
 Load Game Parameter for the Sourceport (defaults to GZDooms `-loadgame`)
-
-## Oblige Integration
-[Oblige](http://oblige.sourceforge.net/) is a Random Map generator if you need help to compile it on MacOS [here](https://github.com/FreaKzero/ssgl-doom-launcher/wiki/Oblige-Compile-and-Install-on-macOS) i have written up how i did it. 
-
-To save a config in Oblige, first setup your wanted settings in Oblige - after that:  
-`Menu -> Config Manager` then `in the Config Manager hit Save`  
-And Save this Build Configurations as an `.txt` File in a seperate Directory (see **Oblige Build Configs**)
-
-### Oblige Binary
-The Path to the Oblige Binary or Oblige.exe
-
-### Oblige Build Configs
-The Path to the Directory where your Oblige Build Configurations are.
