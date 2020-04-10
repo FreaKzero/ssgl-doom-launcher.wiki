@@ -14,7 +14,7 @@ And here are your Settings, Packages and Sourceports stored as JSON Files.
 # Step 1 - Settings
 
 ## WAD Directory (Required)
-The Directory where **ALL** your Mods and iWADS are stored, SSGL is able to differentiate between iWads and Modfiles while crawling through the Directory structures. This directory has not to be Flat, organize your files to your liking. 
+The Directory where **ALL** your Mods and iWADS are stored, SSGL is able to differentiate between iWads and Modfiles while crawling through the Directory structures. This directory has not to be Flat, you can even filter through the last 3 Directories in SSGL itself.
 
 SSGL "sees" the following **Mod Fileextensions:**  
 - PK3
